@@ -23,6 +23,10 @@
 
 </div>
 
+> [!IMPORTANT]
+> **Prisma está em desenvolvimento.** A Bytecode Studio está trabalhando para deixar o jogo o mais completo possível, com a melhor experiência de jogo.
+> Mecânicas, fases e visual ainda podem mudar.
+
 ---
 
 ## Quando a cor virou erro
@@ -157,7 +161,7 @@ O progresso fica no aparelho. Para levar a outro, use **Exportar** e **Importar*
 
 Prisma is an action-adventure in isometric pixel art, where the scenery itself is your weapon. There was a time when the world was chaotic, vibrant and driven by the Primordial Light. Then came the Architect, who saw all that unpredictability as a defect. Lumen was born from the last spark of light the system forgot to catalogue: no sword, no armor, just a lantern, curiosity and the one thing no calculation can predict.
 
-Play in the browser at [prismaproject.company](https://prismaproject.company/play), download the latest build above, or check the [releases](https://github.com/Bytecode-Studio/prisma/releases). The game is in development.
+Play in the browser at [prismaproject.company](https://prismaproject.company/play), download the latest build above, or check the [releases](https://github.com/Bytecode-Studio/prisma/releases). **Prisma is in development:** Bytecode Studio is working to make the game as complete as possible, with the best gameplay experience.
 
 </details>
 
