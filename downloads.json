@@ -1,8 +1,8 @@
 {
-  "version": "0.1.8",
+  "version": "0.1.9",
   "date": "2026-11-28",
   "files": {
-    "windows": "https://github.com/Bytecode-Studio/prisma/releases/download/build-8/Prisma-Windows-Setup.exe",
-    "linux": "https://github.com/Bytecode-Studio/prisma/releases/download/build-8/Prisma-Linux.AppImage"
+    "windows": "https://github.com/Bytecode-Studio/prisma/releases/download/build-9/Prisma-Windows-Setup.exe",
+    "linux": "https://github.com/Bytecode-Studio/prisma/releases/download/build-9/Prisma-Linux.AppImage"
   }
 }
