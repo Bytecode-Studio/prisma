@@ -2,7 +2,18 @@
 
 > Prisma está em desenvolvimento. A Bytecode Studio está trabalhando para deixar o jogo o mais completo possível, com a melhor experiência de jogo.
 
-Versão atual: **0.1.9** (2026-11-28)
+Versão atual: **0.1.10** (2026-11-28)
+
+## 0.1.10 (2026-11-28)
+
+- Chegou o Novo Jogo+: quem completar a jornada pode recomeçar com o que conquistou, num desafio maior.
+- A interface da última região foi redesenhada.
+- Visual renovado: salas com cores próprias e circuitos mais fáceis de enxergar.
+- Há caminhos novos para explorar em andares diferentes, com atalhos que se abrem por dentro.
+- Dois inimigos novos aparecem nas fábricas e nos circuitos, cada um com o seu jeito de atacar.
+- As salas ficaram mais cheias de desafio, em um ritmo que cresce a cada era.
+- Mais pontos de salvamento nas primeiras eras.
+- Nomes longos de salas aparecem inteiros.
 
 ## 0.1.9 (2026-11-28)
 
