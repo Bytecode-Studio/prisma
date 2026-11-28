@@ -87,6 +87,8 @@ A luz de Lumen reage à jornada. Forte, revela o mundo. Fraca, deixa tudo mais i
 </tr>
 </table>
 
+<p align="center"><b>Completou a jornada?</b> O <b>Novo Jogo+</b> recomeça a história com o que você conquistou, num desafio maior.</p>
+
 ---
 
 ## Cada era, um mundo com ritmo próprio
