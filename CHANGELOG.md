@@ -2,7 +2,7 @@
 
 > Prisma está em desenvolvimento. A Bytecode Studio está trabalhando para deixar o jogo o mais completo possível, com a melhor experiência de jogo.
 
-Versão atual: **0.1.10** (2026-11-28)
+Versão atual: **0.1.11** (2026-11-28)
 
 ## 0.1.10 (2026-11-28)
 
