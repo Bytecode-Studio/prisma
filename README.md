@@ -180,6 +180,8 @@ Quem já é Faísca paga só a diferença para virar Chama. É preciso entrar co
 | **Android** | Web app: abra [prismaproject.company/play](https://prismaproject.company/play) e escolha *Instalar app* |
 | **iPhone e iPad** | Web app: abra [prismaproject.company/play](https://prismaproject.company/play) no Safari, toque em *Compartilhar* e em *Adicionar à Tela de Início* |
 
+Instalado, o web app **joga sem internet**: guarda o jogo todo no aparelho e, quando há rede, se atualiza sozinho.
+
 O progresso fica no aparelho. Entrar com o Google (opcional) leva o save para outros aparelhos; sem conta, use **Exportar** e **Importar** na tela de Slots.
 
 ---
@@ -192,7 +194,7 @@ O progresso fica no aparelho. Entrar com o Google (opcional) leva o save para ou
 
 Prisma is an action-adventure in isometric pixel art, where the scenery itself is your weapon. There was a time when the world was chaotic, vibrant and driven by the Primordial Light. Then came the Architect, who saw all that unpredictability as a defect. Lumen was born from the last spark of light the system forgot to catalogue: no sword, no armor, just a lantern, curiosity and the one thing no calculation can predict.
 
-Play in the browser at [prismaproject.company](https://prismaproject.company/play) or install it as a web app. The game is free; if you like, you can [support it](https://prismaproject.company/apoiar) with a one-time payment and get cosmetic perks. **Prisma is in development:** Bytecode Studio is working to make the game as complete as possible, with the best gameplay experience.
+Play in the browser at [prismaproject.company](https://prismaproject.company/play) or install it as a web app that works offline. The game is free; if you like, you can [support it](https://prismaproject.company/apoiar) with a one-time payment and get cosmetic perks. **Prisma is in development:** Bytecode Studio is working to make the game as complete as possible, with the best gameplay experience.
 
 </details>
 
