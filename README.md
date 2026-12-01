@@ -8,15 +8,13 @@
 <p>Ação e aventura em pixel art isométrico, em que o próprio cenário é a sua arma.</p>
 
 <p>
-<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FBytecode-Studio%2Fprisma%2Fmain%2Fdownloads.json&query=%24.version&style=flat-square&label=vers%C3%A3o&color=ffb347&labelColor=14101f" alt="Versão atual">
 <img src="https://img.shields.io/badge/estado-em%20desenvolvimento-7a5cff?style=flat-square&labelColor=14101f" alt="Em desenvolvimento">
 <img src="https://img.shields.io/badge/idiomas-PT%20%7C%20EN-3fb6ff?style=flat-square&labelColor=14101f" alt="Português e inglês">
 </p>
 
 <p>
 <a href="https://prismaproject.company/play"><img src="https://img.shields.io/badge/%E2%96%B6%20Jogar%20no%20navegador-ffb347?style=for-the-badge" alt="Jogar no navegador"></a>
-<a href="https://github.com/Bytecode-Studio/prisma/releases/latest/download/Prisma-Windows-Setup.exe"><img src="https://img.shields.io/badge/Baixar-Windows-14101f?style=for-the-badge" alt="Baixar para Windows"></a>
-<a href="https://github.com/Bytecode-Studio/prisma/releases/latest/download/Prisma-Linux.AppImage"><img src="https://img.shields.io/badge/Baixar-Linux-14101f?style=for-the-badge&logo=linux&logoColor=white" alt="Baixar para Linux"></a>
+<a href="https://prismaproject.company/apoiar"><img src="https://img.shields.io/badge/%E2%9C%A6%20Apoiar%20o%20jogo-ffe08a?style=for-the-badge" alt="Apoiar o jogo"></a>
 </p>
 
 <p><a href="https://prismaproject.company"><b>prismaproject.company</b></a><br><sub>O site do jogo, com o trailer, a galeria e a trilha sonora.</sub></p>
@@ -141,19 +139,46 @@ O que vem depois, só jogando.
 
 ---
 
+## Deixe a sua luz no mundo de Prisma
+
+O jogo é de graça. Quem quiser apoiar o desenvolvimento ganha vantagens **só de aparência**: nada muda vida, dano ou fases. Um pagamento só, sem assinatura.
+
+<p><img src="vitrine/cores.webp" width="880" alt="Lumen nas cores padrão, oceano, mata, violeta e de Fundador"></p>
+
+<table>
+<tr>
+<td width="50%"><img src="vitrine/mural.webp" alt="O Mural das Faíscas: uma sala com uma luz para cada apoiador"></td>
+<td width="50%"><img src="vitrine/foto-filtro.webp" alt="Uma foto tirada no jogo com o filtro da Fornalha"></td>
+</tr>
+<tr>
+<td align="center"><sub>O Mural das Faíscas (imagem de exemplo)</sub></td>
+<td align="center"><sub>Modo Foto com filtro de era</sub></td>
+</tr>
+</table>
+
+| | **Faísca** · R$ 10 | **Chama** · R$ 25 |
+| --- | :---: | :---: |
+| A sua cor no Lumen | ✔ | ✔ |
+| Seu nome no Mural das Faíscas, depois de aprovado | ✔ | ✔ |
+| Cor de Fundador, para os 100 primeiros apoiadores | ✔ | ✔ |
+| Filtros de era no Modo Foto | | ✔ |
+| Fotos sem a assinatura do jogo | | ✔ |
+
+Quem já é Faísca paga só a diferença para virar Chama. É preciso entrar com o Google, e o pagamento é feito na página do Mercado Pago. As vantagens são liberadas na conta e valem no navegador e no web app, no computador e no celular.
+
+<p align="center"><a href="https://prismaproject.company/apoiar"><b>Apoiar o Prisma</b></a> · <a href="https://prismaproject.company/termos">Termos</a> · <a href="https://prismaproject.company/privacidade">Privacidade</a></p>
+
+---
+
 ## Como jogar
 
 | Onde | Como |
 | --- | --- |
-| **Navegador** | [Jogue agora](https://prismaproject.company/play), sem instalar nada |
-| **Windows** | [Instalador](https://github.com/Bytecode-Studio/prisma/releases/latest/download/Prisma-Windows-Setup.exe). Se o Windows mostrar um aviso, escolha *Mais informações* e *Executar assim mesmo* |
-| **Linux** | [AppImage](https://github.com/Bytecode-Studio/prisma/releases/latest/download/Prisma-Linux.AppImage), sem instalação. Depois de baixar, permita que o arquivo seja executado |
-| **Android** | Web app: abra [prismaproject.company/play](https://prismaproject.company/play) e escolha *Instalar app*. O APK vem em breve |
+| **Computador** | [Jogue no navegador](https://prismaproject.company/play), sem instalar nada |
+| **Android** | Web app: abra [prismaproject.company/play](https://prismaproject.company/play) e escolha *Instalar app* |
 | **iPhone e iPad** | Web app: abra [prismaproject.company/play](https://prismaproject.company/play) no Safari, toque em *Compartilhar* e em *Adicionar à Tela de Início* |
 
-O progresso fica no aparelho. Para levar a outro, use **Exportar** e **Importar** na tela de Slots.
-
-**Novidades de cada versão:** [CHANGELOG](CHANGELOG.md) · **Todas as versões:** [Releases](https://github.com/Bytecode-Studio/prisma/releases)
+O progresso fica no aparelho. Entrar com o Google (opcional) leva o save para outros aparelhos; sem conta, use **Exportar** e **Importar** na tela de Slots.
 
 ---
 
@@ -165,7 +190,7 @@ O progresso fica no aparelho. Para levar a outro, use **Exportar** e **Importar*
 
 Prisma is an action-adventure in isometric pixel art, where the scenery itself is your weapon. There was a time when the world was chaotic, vibrant and driven by the Primordial Light. Then came the Architect, who saw all that unpredictability as a defect. Lumen was born from the last spark of light the system forgot to catalogue: no sword, no armor, just a lantern, curiosity and the one thing no calculation can predict.
 
-Play in the browser at [prismaproject.company](https://prismaproject.company/play), download the latest build above, or check the [releases](https://github.com/Bytecode-Studio/prisma/releases). **Prisma is in development:** Bytecode Studio is working to make the game as complete as possible, with the best gameplay experience.
+Play in the browser at [prismaproject.company](https://prismaproject.company/play) or install it as a web app. The game is free; if you like, you can [support it](https://prismaproject.company/apoiar) with a one-time payment and get cosmetic perks. **Prisma is in development:** Bytecode Studio is working to make the game as complete as possible, with the best gameplay experience.
 
 </details>
 
