@@ -19,7 +19,7 @@
 <a href="https://github.com/Bytecode-Studio/prisma/releases/latest/download/Prisma-Linux.AppImage"><img src="https://img.shields.io/badge/Baixar-Linux-14101f?style=for-the-badge&logo=linux&logoColor=white" alt="Baixar para Linux"></a>
 </p>
 
-<p><a href="https://prismaproject.company"><b>prismaproject.company</b></a><br><sub>O site do jogo, com a galeria e a trilha sonora.</sub></p>
+<p><a href="https://prismaproject.company"><b>prismaproject.company</b></a><br><sub>O site do jogo, com o trailer, a galeria e a trilha sonora.</sub></p>
 
 </div>
 
@@ -86,6 +86,8 @@ A luz de Lumen reage à jornada. Forte, revela o mundo. Fraca, deixa tudo mais i
 </td>
 </tr>
 </table>
+
+<p align="center"><b>Modo Foto:</b> pause, passeie com a câmera pela sala e guarde o momento.</p>
 
 <p align="center"><b>Completou a jornada?</b> O <b>Novo Jogo+</b> recomeça a história com o que você conquistou, num desafio maior.</p>
 
