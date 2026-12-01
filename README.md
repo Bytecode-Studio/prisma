@@ -164,6 +164,8 @@ O jogo é de graça. Quem quiser apoiar o desenvolvimento ganha vantagens **só 
 | Filtros de era no Modo Foto | | ✔ |
 | Fotos sem a assinatura do jogo | | ✔ |
 
+Cada Nível tem o seu Mural das Faíscas: a luz de quem apoia é sorteada para um deles e fica lá para sempre.
+
 Quem já é Faísca paga só a diferença para virar Chama. É preciso entrar com o Google, e o pagamento é feito na página do Mercado Pago. As vantagens são liberadas na conta e valem no navegador e no web app, no computador e no celular.
 
 <p align="center"><a href="https://prismaproject.company/apoiar"><b>Apoiar o Prisma</b></a> · <a href="https://prismaproject.company/termos">Termos</a> · <a href="https://prismaproject.company/privacidade">Privacidade</a></p>
