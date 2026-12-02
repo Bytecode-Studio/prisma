@@ -8,7 +8,6 @@
 <p>Ação e aventura em pixel art isométrico, em que o próprio cenário é a sua arma.</p>
 
 <p>
-<img src="https://img.shields.io/badge/estado-em%20desenvolvimento-7a5cff?style=flat-square&labelColor=14101f" alt="Em desenvolvimento">
 <img src="https://img.shields.io/badge/idiomas-PT%20%7C%20EN-3fb6ff?style=flat-square&labelColor=14101f" alt="Português e inglês">
 </p>
 
@@ -20,10 +19,6 @@
 <p><a href="https://prismaproject.company"><b>prismaproject.company</b></a><br><sub>O site do jogo, com o trailer, a galeria e a trilha sonora.</sub></p>
 
 </div>
-
-> [!IMPORTANT]
-> **Prisma está em desenvolvimento.** A Bytecode Studio está trabalhando para deixar o jogo o mais completo possível, com a melhor experiência de jogo.
-> Mecânicas, fases e visual ainda podem mudar.
 
 ---
 
@@ -194,7 +189,7 @@ O progresso fica no aparelho. Entrar com o Google (opcional) leva o save para ou
 
 Prisma is an action-adventure in isometric pixel art, where the scenery itself is your weapon. There was a time when the world was chaotic, vibrant and driven by the Primordial Light. Then came the Architect, who saw all that unpredictability as a defect. Lumen was born from the last spark of light the system forgot to catalogue: no sword, no armor, just a lantern, curiosity and the one thing no calculation can predict.
 
-Play in the browser at [prismaproject.company](https://prismaproject.company/play) or install it as a web app that works offline. The game is free; if you like, you can [support it](https://prismaproject.company/apoiar) with a one-time payment and get cosmetic perks. **Prisma is in development:** Bytecode Studio is working to make the game as complete as possible, with the best gameplay experience.
+Play in the browser at [prismaproject.company](https://prismaproject.company/play) or install it as a web app that works offline. The game is free; if you like, you can [support it](https://prismaproject.company/apoiar) with a one-time payment and get cosmetic perks.
 
 </details>
 
@@ -204,6 +199,6 @@ Play in the browser at [prismaproject.company](https://prismaproject.company/pla
 
 <img src="vitrine/bytecode.png" width="134" alt="Bytecode Studio">
 
-<p><b>Um jogo da Bytecode Studio</b><br><sub>Jogo em desenvolvimento: as imagens podem mudar até o lançamento.</sub></p>
+<p><b>Um jogo da Bytecode Studio</b></p>
 
 </div>
