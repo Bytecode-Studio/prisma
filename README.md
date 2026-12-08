@@ -167,6 +167,22 @@ Quem já é Faísca paga só a diferença para virar Chama. É preciso entrar co
 
 ---
 
+## Como foi feito
+
+Prisma é feito para a web, sem engine pronta: o motor do jogo foi escrito do zero para ele.
+
+| | |
+| --- | --- |
+| **Linguagem e build** | [TypeScript](https://www.typescriptlang.org) em modo estrito, empacotado com [Vite](https://vite.dev) |
+| **Motor próprio** | Laço de jogo, entidades e componentes (ECS), colisão e câmera isométrica escritos para o Prisma, sem Phaser, Pixi ou Godot |
+| **Imagem** | Renderizador em WebGL2 com iluminação dinâmica: é ele que tira a cor das salas e a devolve com a luz de Lumen |
+| **Arte e música** | Pixels, paletas, músicas e efeitos sonoros escritos como código e gerados por ferramentas próprias, nada desenhado ou gravado à mão |
+| **Conteúdo** | Salas, inimigos e textos descritos em dados e validados no build, para nenhum erro chegar ao jogador |
+| **Qualidade** | Testes automáticos de regras, conteúdo e telas a cada mudança |
+| **Instalação** | Web app (PWA) que guarda o jogo no aparelho, joga sem internet e se atualiza sozinho |
+
+---
+
 ## Como jogar
 
 | Onde | Como |
@@ -189,7 +205,7 @@ O progresso fica no aparelho. Entrar com o Google (opcional) leva o save para ou
 
 Prisma is an action-adventure in isometric pixel art, where the scenery itself is your weapon. There was a time when the world was chaotic, vibrant and driven by the Primordial Light. Then came the Architect, who saw all that unpredictability as a defect. Lumen was born from the last spark of light the system forgot to catalogue: no sword, no armor, just a lantern, curiosity and the one thing no calculation can predict.
 
-Play in the browser at [prismaproject.company](https://prismaproject.company/play) or install it as a web app that works offline. The game is free; if you like, you can [support it](https://prismaproject.company/apoiar) with a one-time payment and get cosmetic perks.
+Play in the browser at [prismaproject.company](https://prismaproject.company/play) or install it as a web app that works offline. It runs on a custom TypeScript engine with a WebGL2 renderer, and its pixels, music and sound effects are all generated from code. The game is free; if you like, you can [support it](https://prismaproject.company/apoiar) with a one-time payment and get cosmetic perks.
 
 </details>
 
